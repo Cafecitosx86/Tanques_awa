@@ -1,0 +1,156 @@
+body {
+   background-color: rgb(red, green, rgb(228, 99, 67));
+    background-image: url(tiger\ lofi\ editao.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    text-align: center;
+
+
+}
+
+h1, h2, h3, h4{
+    font-family: "Frijole", system-ui;
+    font-weight: 400;
+    font-style: normal;
+      font-variation-settings:
+    "MORF" 45,
+    "SHLN" 100;
+}
+.pagblindados{
+    text-align: center;
+    box-sizing: content-box;
+    width: 600px;
+    height: auto;
+    border: 5px inset skyblue;
+    background-color: antiquewhite;
+    margin: 15px auto;
+    padding: 20px;
+    position: sticky;
+    top: 0px;
+}
+
+#ulpresentacion{
+    text-align: center;
+    box-sizing: content-box;
+    opacity: 1;
+    width: 1200px;
+    height: auto;
+    border: 4px inset brown;
+    margin: 15px auto;
+    padding: 20px; 
+    background-color: rgb(252, 238, 219, 0.5);  
+}
+#litanquesligeros{
+    box-sizing: content-box;
+    opacity: 1;
+    width: auto;
+    height: auto;
+    border: 4px inset rgb(161, 248, 158);
+
+
+}
+#tpblindados{
+    box-sizing: content-box;
+    opacity: 1;
+    width: 1200px;
+    height: auto;
+    border: 4px inset rgb(165, 42, 138);
+    margin: 15px auto;
+    padding: 20px; 
+    background-color: rgb(252, 238, 220, 0.5);
+}
+#artligeros {
+    box-sizing: content-box;
+    opacity: 1;
+    width: 800px;
+    height: auto;
+    border: 4px inset rgb(85, 243, 64);
+    margin: 15px auto;
+    padding: 20px; 
+    background-color: rgb(252, 238, 220, 0.5);    
+}
+#artpesados{
+    box-sizing: content-box;
+    opacity: 1;
+    width: 800px;
+    height: auto;
+    border: 4px inset rgb(255, 15, 15);
+    margin: 15px auto;
+    padding: 20px; 
+    background-color: rgb(252, 238, 220, 0.5);
+}
+#artmedios{
+    box-sizing: content-box;
+    opacity: 1;
+    width: 800px;
+    height: auto;
+    border: 4px inset rgb(251, 255, 33);
+    margin: 15px auto;
+    padding: 20px; 
+    background-color: rgb(252, 238, 220, 0.5);
+}
+#artantitanques{
+    box-sizing: content-box;
+    opacity: 1;
+    width: 800px;
+    height: auto;
+    border: 4px inset rgb(204, 2, 255);
+    margin: 15px auto;
+    padding: 20px; 
+    background-color: rgb(252, 238, 220, 0.5);
+}
+#artmaxempleo{
+    box-sizing: content-box;
+    opacity: 1;
+    width: 800px;
+    height: auto;
+    border: 4px inset rgb(4, 217, 255);
+    margin: 15px auto;
+    padding: 20px; 
+    background-color: rgb(252, 238, 220, 0.5);
+}
+#artpanorama{
+    box-sizing: content-box;
+    opacity: 1;
+    width: 800px;
+    height: auto;
+    border: 4px inset rgb(80, 255, 202);
+    margin: 15px auto;
+    padding: 20px; 
+    background-color: rgb(252, 238, 220, 0.5);
+}
+#artinicio{
+    box-sizing: content-box;
+    opacity: 1;
+    width: 800px;
+    height: auto;
+    border: 4px inset rgb(255, 137, 26);
+    margin: 15px auto;
+    padding: 20px; 
+    background-color: rgb(252, 238, 220, 0.5);
+}
+#hola{
+   color: aliceblue; 
+}
+#artindice{
+    box-sizing: content-box;
+    opacity: 1;
+    width: 800px;
+    height: auto;
+    border: 4px inset rgb(4, 0, 255);
+    margin: 15px auto;
+    padding: 20px; 
+    background-color: rgb(252, 238, 220, 0.5);
+}
+.temporizador{
+    box-sizing: content-box;
+    opacity: 1;
+    width: 800px;
+    height: auto;
+    border: 4px inset rgb(255, 137, 26);
+    margin: 15px auto;
+    padding: 20px; 
+    background-color: rgb(252, 238, 220, 0.5);
+}
